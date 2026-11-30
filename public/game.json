@@ -4,11 +4,14 @@
   "status": "published",
   "title": "Blades & Banners: Two Fronts",
   "shortDescription": "Wield the blade above. Command your army below. Reclaim a fractured realm.",
-  "description": "Fight as a Dawnward hero on the upper ridge while your soldiers wage a real-time battle in the valley below. Defeat scouts, raiders, brutes and assassins to earn gold, then recruit a balanced army of swordsmen, archers, shieldbearers, priests, knights and siege golems. Reclaim five lands, defeat Marshal Veyr, and strengthen your army with permanent campaign upgrades.",
+  "description": "Fight as a Dawnward hero on the upper ridge while your soldiers wage a real-time battle in the valley below. Defeat scouts, raiders, brutes and assassins to earn gold, then recruit a balanced army of swordsmen, archers, shieldbearers, priests, knights and siege golems. Reclaim five lands, defeat Marshal Veyr, and strengthen your army with permanent campaign upgrades. Inspired by the hero-and-army action strategy of Battle for Gondor and Prince of War, this independent game puts your hero and army on two simultaneous battlefields.",
   "seoTitle": "Blades & Banners – Free Action Strategy Game",
-  "seoDescription": "Fight on the ridge, recruit soldiers and command a second battle in the valley in this free action strategy game with a five-land campaign.",
+  "seoDescription": "An independent action strategy game inspired by Battle for Gondor and Prince of War. Fight as a hero, recruit an army and reclaim five lands in your browser.",
   "primaryCategory": "Strategy",
-  "categories": ["Strategy", "Action"],
+  "categories": [
+    "Strategy",
+    "Action"
+  ],
   "dimension": "2D",
   "controls": [
     "Desktop: WASD or arrow keys to move and face; Space or left-click on the ridge to attack; Shift to dodge; 1–6 or click cards to recruit; Escape to pause.",
@@ -21,5 +24,14 @@
   "startQuery": "",
   "featured": false,
   "showSource": true,
-  "supportedDevices": ["desktop", "mobile"]
+  "supportedDevices": [
+    "desktop",
+    "mobile"
+  ],
+  "mechanics": [
+    "real-time-combat",
+    "unit-recruitment",
+    "campaign"
+  ],
+  "lastModified": "2026-11-30"
 }
