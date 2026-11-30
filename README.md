@@ -43,4 +43,4 @@ Save key: `pg:blades-and-banners-two-fronts:save:v1`. Do not rename it without e
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Blades & Banners: Two Fronts](https://procrastinate.games/games/blades-and-banners-two-fronts/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
