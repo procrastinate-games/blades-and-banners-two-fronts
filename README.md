@@ -31,7 +31,9 @@ npm run build
 npx --yes github:procrastinate-games/game-publisher#v1
 ```
 
-The shared platform workflow publishes to `https://pg-blades-and-banners-two-fronts.register-c02.workers.dev/` after the separate organization repository is created and source is pushed. That URL is an expected address, not evidence of deployment.
+The shared platform workflow publishes to <https://blades-and-banners-two-fronts.procrastinate.games/>.
+
+Progress and settings start fresh at the new address. The previous address, https://pg-blades-and-banners-two-fronts.register-c02.workers.dev/, still serves the same release and keeps the saves and settings made there. Save keys and formats and the Worker name are unchanged.
 
 ## Artwork, audio and licensing
 
